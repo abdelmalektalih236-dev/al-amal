@@ -1,378 +1,403 @@
-<?xml version="1.0" encoding="utf-8"?><!-- Playground : écrivez ici le layout des exemples du cours -->
+<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    tools:context=".PlaygroundActivity">
+    android:padding="24dp">
 
-    <!--    <TextView-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="@string/s01_contact"-->
-    <!--        android:textSize="20sp"-->
-    <!--        android:autoLink="web|phone|email" />-->
-
-
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtInfo"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="@string/s01_bienvenue"-->
-    <!--        android:textColor="#1B7A3E"-->
-    <!--        android:textSize="26sp"-->
-    <!--        android:textStyle="bold"-->
-    <!--        android:layout_gravity="center_horizontal" />-->
-
-
-    <!--    <TextView-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Touchez la tasse pour commander"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <ImageView-->
-    <!--        android:layout_width="140dp"-->
-    <!--        android:layout_height="140dp"-->
-    <!--        android:layout_gravity="center_horizontal"-->
-    <!--        android:src="@drawable/s01_ic_cafe"-->
-    <!--        android:contentDescription="Commander un cafe"-->
-    <!--        android:onClick="commanderCafe"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtCommande"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="22sp"/>-->
-
-
-    <!--    <Button-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Imprimer (2DH la page)"-->
-    <!--        android:textSize="22sp"-->
-    <!--        android:id="@+id/btnImprimer"-->
-    <!--        app:icon="@drawable/s01_ic_imprimer"/>-->
-    <!--    <Button-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Scanner (bientot)"-->
-    <!--        android:textSize="20sp"-->
-    <!--        android:enabled="false"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtPages"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:layout_marginTop="16sp"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <LinearLayout-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="match_parent"-->
-    <!--        android:orientation="vertical"-->
-    <!--        >-->
-    <!--        <ImageView-->
-    <!--            android:id="@+id/imgLogo"-->
-    <!--            android:layout_width="160dp"-->
-    <!--            android:layout_height="160dp"-->
-    <!--            android:layout_gravity="center_horizontal"-->
-    <!--            android:src="@drawable/s01_ic_poste"-->
-    <!--            android:contentDescription="Logo du cybercafe"-->
-    <!--            />-->
-    <!--        <TextView-->
-    <!--            android:id="@+id/txtBienvenue"-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="Bienvenue au cybercafe Al Amal"-->
-    <!--            android:textSize="30sp"-->
-    <!--            android:textColor="#1B7A3E" />-->
-    <!--        <TextView-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="@string/s01_horaires"-->
-    <!--            android:textSize="24sp"-->
-    <!--            />-->
-    <!--        <TextView-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="@string/s01_tarif"-->
-    <!--            android:textSize="24sp"-->
-    <!--            android:textStyle="bold"-->
-    <!--            />-->
-    <!--        <EditText-->
-    <!--            android:layout_width="match_parent"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:hint="Votre prenom"-->
-    <!--            android:inputType="textPersonName"-->
-    <!--            android:textSize="22sp"-->
-    <!--            android:id="@+id/edtPrenom"-->
-
-    <!--            />-->
-    <!--        <Button-->
-    <!--            android:layout_width="match_parent"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="Entrer"-->
-    <!--            android:textSize="20sp"-->
-    <!--            android:id="@+id/btnEntrer"/>-->
-    <!--        <TextView-->
-    <!--            android:id="@+id/txtSalut"-->
-    <!--            android:layout_width="match_parent"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:gravity="center"-->
-    <!--            android:textSize="22sp"/>-->
-
-
-    <!--    </LinearLayout>-->
-    <!--    <com.google.android.material.floatingactionbutton.FloatingActionButton-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:id="@+id/fabNouveau"-->
-    <!--        android:layout_gravity="bottom|end"-->
-    <!--        android:layout_margin="16dp"-->
-    <!--        android:src="@drawable/s01_ic_ajouter"-->
-    <!--        android:contentDescription="Nouveau client"-->
-    <!--        app:fabSize="normal"-->
-    <!--        />-->
-    <!-- Étape 1 - options (CheckBox) : chaque case se coche à part -->
-    <!--    <TextView-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Options (2 DH chacune)"-->
-    <!--        android:textSize="24sp"-->
-    <!--        android:textStyle="bold" />-->
-
-    <!--    <CheckBox-->
-    <!--        android:id="@+id/chkImpression"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Impression"-->
-    <!--        android:textSize="22sp" />-->
-
-    <!--    <CheckBox-->
-    <!--        android:id="@+id/chkCasque"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Casque audio"-->
-    <!--        android:textSize="22sp" />-->
-
-    <!--    <CheckBox-->
-    <!--        android:id="@+id/chkScanner"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Scanner"-->
-    <!--        android:textSize="22sp" />-->
-
-    <!--    <Button-->
-    <!--        android:id="@+id/btnTotal"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="calculer" />-->
-
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtTotal"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="22sp" />-->
-    <!--    />-->
-    <!-- Étape 2 - forfait (RadioButton dans un RadioGroup) : un seul choix -->
-
-    <!-- Étape 3 — ToggleButton et Switch : marche ou arrêt -->
-    <!--    <ToggleButton-->
-    <!--        android:id="@+id/tglClim"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textOff="Clim : OFF"-->
-    <!--        android:textOn="Clim : ON"-->
-    <!--        android:textSize="20sp" />-->
-    <!--    <com.google.android.material.materialswitch.MaterialSwitch-->
-    <!--        android:id="@+id/swSilence"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Mode silencieux"-->
-    <!--        android:textSize="22sp" />-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtEtat"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Clim éteinte, son activé"-->
-    <!--        android:textSize="22sp" />-->
-    <!--    <TextView-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="poste souhaite"-->
-    <!--        android:textSize="24sp"-->
-    <!--        android:textStyle="bold"/>-->
-    <!--    <Spinner-->
-    <!--        android:id="@+id/spPoste"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:minHeight="56dp"-->
-    <!--        android:entries="@array/s02_postes"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtPoste"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <TextView-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="24sp"-->
-    <!--        android:text="poste (liste remplie par le code)"-->
-    <!--        android:textStyle="bold"/>-->
-    <!--    <Spinner-->
-    <!--        android:id="@+id/spPosteCode"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:minHeight="56dp"/>-->
-    <!--    <Button-->
-    <!--        android:id="@+id/btnVider"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="vider la liste"/>-->
-
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtPosteCode"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtMenu"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="toucher les 3 points ou l'incone en haut a droite"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <TextView-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="appui long sur un poste : "-->
-    <!--        android:textSize="20sp"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtPoste3"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:layout_margin="16dp"-->
-    <!--        android:background="#E8F5E9"-->
-    <!--        android:text="poste 3 . yassine . 25 min restantes"-->
-    <!--        android:textSize="22sp"/>-->
-    <!--    <TextView-->
-    <!--        android:id="@+id/txtContext"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:textSize="22sp"/>-->
 <!--    <TextView-->
 <!--        android:layout_width="wrap_content"-->
 <!--        android:layout_height="wrap_content"-->
-<!--        android:text="Appui long sur la reservation :"-->
+<!--        android:text="Fiche client"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape1 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnValider"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Valider"-->
 <!--        android:textSize="20sp" />-->
 
 <!--    <TextView-->
-<!--        android:id="@+id/txtResa"-->
+<!--        android:id="@+id/txtResultat"-->
 <!--        android:layout_width="wrap_content"-->
 <!--        android:layout_height="wrap_content"-->
-<!--        android:layout_marginTop="16dp"-->
-<!--        android:background="#E8F5E9"-->
-<!--        android:padding="16dp"-->
-<!--        android:text="Reservation .Hayat. poste 5 . 15 h"-->
 <!--        android:textSize="22sp" />-->
 
 <!--    <TextView-->
-<!--        android:id="@+id/txtAction"-->
 <!--        android:layout_width="wrap_content"-->
 <!--        android:layout_height="wrap_content"-->
-<!--        android:textSize="22sp" />-->
+<!--        android:text="Carte d'identité"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
 
-    <!-- Étape 8 — menu pop-up : un bouton « 3 points » à côté du poste 7 -->
-<!--    <LinearLayout-->
+<!--    &lt;!&ndash; region etape2 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtCin"-->
 <!--        android:layout_width="match_parent"-->
 <!--        android:layout_height="wrap_content"-->
-<!--        android:background="#E8F5E9"-->
-<!--        android:gravity="center_vertical"-->
-<!--        android:orientation="horizontal">-->
+<!--        android:hint="N° CIN (ex. AB123456)"-->
+<!--        android:inputType="textCapCharacters"-->
+<!--        android:maxLength="8"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Téléphone"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
 
-<!--        <TextView-->
-<!--            android:layout_width="0dp"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:layout_weight="1"-->
-<!--            android:padding="16dp"-->
-<!--            android:text="Poste 7 · Mehdi"-->
-<!--            android:textSize="22sp" />-->
-
-<!--        <ImageButton-->
-<!--            android:id="@+id/btnPlus"-->
-<!--            android:layout_width="56dp"-->
-<!--            android:layout_height="56dp"-->
-<!--            android:background="@android:color/transparent"-->
-<!--            android:contentDescription="Plus d'actions"-->
-<!--            android:src="@drawable/s02_ic_plus" />-->
-<!--    </LinearLayout>-->
+<!--    &lt;!&ndash; region etape3 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="06 12 34 56 78"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
 
 <!--    <TextView-->
-<!--        android:id="@+id/txtPopup"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="E-mail"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape4 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtMail"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="prenom@exemple.ma"-->
+<!--        android:inputType="textEmailAddress"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Mot de passe Wi-Fi client"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape5 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtMdp"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Mot de passe"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <CheckBox-->
+<!--        android:id="@+id/chkAfficher"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Afficher le mot de passe"-->
+<!--        android:textSize="20sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Âge et date d'inscription"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape6 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtAge"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Âge"-->
+<!--        android:inputType="number"-->
+<!--        android:maxLength="3"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtDate"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Date (jj/mm/aaaa)"-->
+<!--        android:inputType="datetime"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Message pour Saïd"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape7 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtMessage"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:gravity="top"-->
+<!--        android:hint="Votre message (panne, suggestion…)"-->
+<!--        android:inputType="textMultiLine|textCapSentences"-->
+<!--        android:minLines="3"-->
+<!--        android:maxLines="6"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Fiche client"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Téléphone"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtFocus"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Touchez un champ"-->
+<!--        android:textSize="22sp" />-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Client déjà connu"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:text="Hayat Alaoui"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nouveau téléphone"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtInfo"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:focusable="false"-->
+<!--        android:text="Seul le téléphone a changé"-->
+<!--        android:textSize="22sp" />-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Inscription rapide"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    &lt;!&ndash; region etape10 &ndash;&gt;-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:imeOptions="actionNext"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:nextFocusDown="@id/edtTel"-->
+<!--        android:nextFocusForward="@id/edtTel"-->
+<!--        android:textSize="22sp" />-->
+<!--    &lt;!&ndash; endregion &ndash;&gt;-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtMail"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="E-mail (facultatif)"-->
+<!--        android:inputType="textEmailAddress"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Téléphone"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtFocus"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textSize="22sp" />-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Fiche client"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtMail"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="E-mail"-->
+<!--        android:inputType="textEmailAddress"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Téléphone"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnQuel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Quel champ a le focus ?"-->
+<!--        android:textSize="20sp" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtFocus"-->
 <!--        android:layout_width="wrap_content"-->
 <!--        android:layout_height="wrap_content"-->
 <!--        android:textSize="22sp" />-->
 
-        <!-- Étape 8 — quelle vue a le focus ? -->
-<!--        <TextView-->
-<!--            android:layout_width="wrap_content"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:text="Fiche client"-->
-<!--            android:textSize="24sp"-->
-<!--            android:textStyle="bold" />-->
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Fiche client"-->
+<!--        android:textSize="24sp"-->
+<!--        android:textStyle="bold" />-->
 
-<!--        <EditText-->
-<!--            android:id="@+id/edtNomFocus"-->
-<!--            android:layout_width="match_parent"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:hint="Nom complet"-->
-<!--            android:inputType="textPersonName"-->
-<!--            android:textSize="22sp" />-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtNom"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Nom complet"-->
+<!--        android:inputType="textPersonName|textCapWords"-->
+<!--        android:textSize="22sp" />-->
 
-<!--        <EditText-->
-<!--            android:id="@+id/edtTelFocus"-->
-<!--            android:layout_width="match_parent"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:hint="Téléphone"-->
-<!--            android:inputType="phone"-->
-<!--            android:textSize="22sp" />-->
+<!--    <EditText-->
+<!--        android:id="@+id/edtCin"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="N° CIN"-->
+<!--        android:inputType="textCapCharacters"-->
+<!--        android:maxLength="8"-->
+<!--        android:textSize="22sp" />-->
 
-<!--        <TextView-->
-<!--            android:id="@+id/txtFocus"-->
-<!--            android:layout_width="wrap_content"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:text="Touchez un champ"-->
-<!--            android:textSize="22sp" />-->
-    <!-- Étape 9 — requestFocus() : client déjà connu -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Client déjà connu"
-        android:textSize="24sp"
-        android:textStyle="bold" />
+<!--    <EditText-->
+<!--        android:id="@+id/edtTel"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Téléphone (10 chiffres)"-->
+<!--        android:inputType="phone"-->
+<!--        android:textSize="22sp" />-->
 
-    <EditText
-        android:id="@+id/edtNomConnu"
+<!--    <EditText-->
+<!--        android:id="@+id/edtMdp"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Mot de passe (6 caractères min.)"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:textSize="22sp" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnEnregistrer"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Enregistrer"-->
+<!--        android:textSize="20sp" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtResultat"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textSize="22sp" />-->
+    <LinearLayout
+        android:id="@+id/formulaire_poste"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Nom complet"
-        android:inputType="textPersonName"
-        android:text="Hayat Alaoui"
-        android:textSize="22sp" />
-
-    <EditText
-        android:id="@+id/edtTelConnu"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Nouveau téléphone"
-        android:inputType="phone"
-        android:textSize="22sp" />
-
-    <TextView
-        android:id="@+id/txtInfo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:focusable="false"
-        android:text="Seul le téléphone a changé"
-        android:textSize="22sp" />
-
-
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minEms="5"
+                android:text="Client :"
+                android:textSize="20sp" />
+            <EditText
+                android:id="@+id/saisie_client"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Saïd"
+                android:inputType="textPersonName"
+                android:textSize="20sp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minEms="5"
+                android:text="Poste :"
+                android:textSize="20sp" />
+            <EditText
+                android:id="@+id/saisie_poste"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="4"
+                android:inputType="number"
+                android:textSize="20sp" />
+        </LinearLayout>
     </LinearLayout>
+
+
+</LinearLayout>

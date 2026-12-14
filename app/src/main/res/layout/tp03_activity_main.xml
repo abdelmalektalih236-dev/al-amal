@@ -10,5 +10,63 @@
         android:layout_height="wrap_content"
         android:text="TP S03 — MainActivity : à vous de jouer"
         android:textSize="20sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txt1"
+        android:text="Fiche client"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edittx2"
+        android:inputType="textPersonName"
+        android:textSize="22sp"
+        android:hint="numero du telephone"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edittx1"
+        android:inputType="textCapCharacters"
+        android:maxLength="8"
+        android:textSize="22sp"
+        android:hint="N CIN (J59959940)"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/afftxt"/>
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/afFtxt"/>
+
+    <EditText
+        android:id="@+id/edtTel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="0610203040"
+        android:inputType="number"
+        android:maxLength="8"
+        android:textSize="22sp" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edtMdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:hint="Mot de passe (6 caracteres minimum)"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btn1"
+        android:text="Enregistrer"/>
 
 </LinearLayout>
