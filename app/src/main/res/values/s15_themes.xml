@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="s15_Theme.AlAmalS15.SansBarre" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/s15_vert_ofppt</item>
+        <item name="colorOnPrimary">@color/s15_white</item>
+        <!-- NOUVEAU colorSecondaryContainer : fond de l'onglet choisi (barre du bas) -->
+        <item name="colorSecondaryContainer">@color/s15_vert_clair</item>
+    </style>
+</resources>

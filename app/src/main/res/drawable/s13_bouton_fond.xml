@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Étape 1 — selector : Android prend le PREMIER item qui correspond à l'état -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- NOUVEAU state_pressed="true" : cet item sert PENDANT l'appui du doigt -->
+    <!-- l'item sans état sert dans tous les autres cas : il doit être le DERNIER -->
+    <item android:state_pressed="true" android:drawable="@drawable/s13_bouton_appui" />
+    <item android:drawable="@drawable/s13_bouton_normal" />
+</selector>

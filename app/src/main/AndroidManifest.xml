@@ -48,6 +48,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".DetailPosteActivity"
+            android:label="Détail du poste" />
 
 
         <!-- ═════════════ TP : un écran vide par écran à réaliser (tp/sNN) ═════════════ -->

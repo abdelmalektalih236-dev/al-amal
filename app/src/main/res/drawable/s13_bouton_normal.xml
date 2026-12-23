@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Étape 1 — le bouton au repos -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- NOUVEAU <solid> : fond d'une seule couleur (pas de dégradé) -->
+    <solid android:color="@color/s13_vert_ofppt" />
+    <!-- radius="32dp" = moitié de la hauteur du bouton (64dp) : bouts tout ronds -->
+    <corners android:radius="32dp" />
+</shape>

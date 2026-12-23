@@ -1,0 +1,20 @@
+<resources>
+    <!-- NOUVEAU <style name="…"> : un paquet d'attributs, appelé par @style/… -->
+    <!-- <item name="android:textSize">22sp</item> = android:textSize="22sp" -->
+    <style name="s13_TarifTexte">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/s13_fond_poste</item>
+        <item name="android:textColor">@color/s13_vert_ofppt</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- héritage : parent = s13_TarifTexte ; on n'écrit que ce qui change -->
+    <style name="s13_TitreTarifs" parent="s13_TarifTexte">
+        <item name="android:background">@drawable/s13_bandeaux</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@color/s13_white</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+</resources>
