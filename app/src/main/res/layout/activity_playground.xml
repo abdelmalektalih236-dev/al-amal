@@ -1,13 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="24dp"
-    >
+    android:padding="24dp">
+    <!--    &lt;!&ndash; Étape 2 — Guideline à 35 %, champs en 0dp, labels sur la ligne de base, chaîne de 3 boutons &ndash;&gt;-->
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="match_parent">-->
+
+    <!--        &lt;!&ndash; layout_constraintGuide_percent="0.35" : placée à 35 % de la largeur &ndash;&gt;-->
+    <!--        <androidx.constraintlayout.widget.Guideline-->
+    <!--            android:id="@+id/repere"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:orientation="vertical"-->
+    <!--            app:layout_constraintGuide_percent="0.35"/>-->
+
+    <!--        <EditText-->
+    <!--            android:id="@+id/saisie_client"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:hint="Anwar"-->
+    <!--            android:textSize="20sp"-->
+    <!--            app:layout_constraintTop_toTopOf="parent"-->
+    <!--            app:layout_constraintStart_toStartOf="@id/repere"-->
+    <!--            app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <!--        &lt;!&ndash; NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même &ndash;&gt;-->
+    <!--        &lt;!&ndash; ligne d'écriture que le texte du champ (alignement parfait) &ndash;&gt;-->
+    <!--        <TextView-->
+    <!--            android:id="@+id/label_client"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:text="Client :"-->
+    <!--            android:textSize="20sp"-->
+    <!--            app:layout_constraintStart_toStartOf="parent"-->
+
+    <!--            />-->
+
+    <!--        <EditText-->
+    <!--            android:id="@+id/saisie_poste"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:hint="12"-->
+    <!--            android:inputType="number"-->
+    <!--            android:textSize="20sp"-->
+    <!--            app:layout_constraintTop_toBottomOf="@id/saisie_client"-->
+    <!--            app:layout_constraintStart_toStartOf="@id/repere"-->
+    <!--            app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/label_poste"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:text="Poste n° :"-->
+    <!--            android:textSize="20sp"-->
+    <!--            app:layout_constraintStart_toStartOf="parent"-->
+    <!--             />-->
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
 
     <!--    <TextView-->
     <!--        android:layout_width="wrap_content"-->
@@ -223,7 +277,7 @@
     <!--        android:textSize="24sp"-->
     <!--        android:textStyle="bold" />-->
 
-    <!-- region etape10 -->
+    <!--    &lt;!&ndash; region etape10 &ndash;&gt;-->
     <!--    <EditText-->
     <!--        android:id="@+id/edtNom"-->
     <!--        android:layout_width="match_parent"-->
@@ -245,8 +299,7 @@
     <!--        android:textSize="22sp" />-->
 
     <!--    <EditText-->
-
-    .<!--        android:id="@+id/edtTel"-->
+    <!--        android:id="@+id/edtTel"-->
     <!--        android:layout_width="match_parent"-->
     <!--        android:layout_height="wrap_content"-->
     <!--        android:hint="Téléphone"-->
@@ -354,9 +407,6 @@
     <!--        android:layout_width="wrap_content"-->
     <!--        android:layout_height="wrap_content"-->
     <!--        android:textSize="22sp" />-->
-
-
-
     <!--    <LinearLayout-->
     <!--        android:id="@+id/formulaire_poste"-->
     <!--        android:layout_width="match_parent"-->
@@ -403,120 +453,67 @@
     <!--                android:inputType="number"-->
     <!--                android:textSize="20sp" />-->
     <!--        </LinearLayout>-->
+    <!--    </LinearLayout>-->
     <!--    <RelativeLayout-->
     <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_height="match_parent">-->
 
-    <!--        >-->
+    <!--        <TextView-->
+    <!--            android:id="@+id/titre"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_alignParentTop="true"-->
+    <!--            android:layout_centerHorizontal="true"-->
+    <!--            android:text="Al Amal — Connexion"-->
+    <!--            android:textSize="26sp"-->
+    <!--            android:textStyle="bold" />-->
+    <!--        <TextView-->
+    <!--            android:id="@+id/sous_titre"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_below="@id/titre"-->
+    <!--            android:layout_alignParentBottom="true"-->
+    <!--            android:layout_centerHorizontal="true"-->
+    <!--            android:text="Réservez votre poste"-->
+    <!--            android:textSize="18sp" />-->
 
-
-    <!--    <TextView-->
-    <!--        android:id="@+id/titre"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Al Amal — Connexion"-->
-    <!--        android:textSize="26sp"-->
-    <!--        android:textStyle="bold"-->
-    <!--        android:layout_alignParentTop="true"-->
-    <!--        android:layout_centerHorizontal="true"-->
-    <!--        />-->
-    <!--    <EditText-->
-    <!--        android:id="@+id/saisie_nom"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:layout_marginTop="24dp"-->
-    <!--        android:hint="Nom du client"-->
-    <!--        android:inputType="textPersonName"-->
-    <!--        android:textSize="20sp"-->
-    <!--        android:layout_below="@id/titre"-->
-    <!--        />-->
+    <!--        <EditText-->
+    <!--            android:id="@+id/saisie_nom"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="24dp"-->
+    <!--            android:hint="Nom du client"-->
+    <!--            android:layout_below="@+id/titre"-->
+    <!--            android:inputType="textPersonName"-->
+    <!--            android:textSize="20sp" />-->
     <!--    <CheckBox-->
     <!--        android:id="@+id/case_habitue"-->
     <!--        android:layout_width="wrap_content"-->
     <!--        android:layout_height="wrap_content"-->
     <!--        android:text="Client habitué"-->
-    <!--        android:textSize="18sp"-->
-    <!--        android:layout_below="@id/saisie_nom">-->
-    <!--    <Button-->
-    <!--        android:id="@+id/bouton_entrer"-->
-    <!--        android:layout_width="wrap_content"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Entrer"-->
-    <!--        android:textSize="18sp"-->
-    <!--        android:layout_alignParentBottom="true"-->
-    <!--        android:layout_centerHorizontal="true"-->
-
-    <!--        />-->
+    <!--        android:layout_below="@+id/saisie_nom"-->
+    <!--        android:textSize="18sp" />-->
+    <!--        <Button-->
+    <!--            android:id="@+id/bouton_entrer"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:text="Entrer"-->
+    <!--            android:layout_alignParentBottom="true"-->
+    <!--            android:layout_centerHorizontal="true"-->
+    <!--            android:textSize="18sp"-->
+    <!--            />-->
     <!--    </RelativeLayout>-->
-    <!--    -->
+
+
+
+
     <!-- Étape 2 — Guideline à 35 %, champs en 0dp, labels sur la ligne de base, chaîne de 3 boutons -->
     <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
     <!--        android:layout_width="match_parent"-->
     <!--        android:layout_height="match_parent">-->
 
-    <!--        &lt;!&ndash; layout_constraintGuide_percent="0.35" : placée à 35 % de la largeur &ndash;&gt;-->
-    <!--        <androidx.constraintlayout.widget.Guideline-->
-    <!--            android:id="@+id/repere"-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:orientation="vertical"-->
-    <!--            app:layout_constraintGuide_percent="0.35" />-->
-
-
-    <!--        <EditText-->
-    <!--            android:id="@+id/saisie_client"-->
-    <!--            android:layout_width="0dp"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:hint="Anwar"-->
-    <!--            android:textSize="20sp"-->
-    <!--            app:layout_constraintTop_toTopOf="parent"-->
-    <!--            app:layout_constraintStart_toStartOf="@id/repere"-->
-    <!--            app:layout_constraintEnd_toEndOf="parent"-->
-    <!--        />-->
-
-    <!--        &lt;!&ndash; NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même &ndash;&gt;-->
-    <!--        &lt;!&ndash; ligne d'écriture que le texte du champ (alignement parfait) &ndash;&gt;-->
-    <!--        <TextView-->
-    <!--            android:id="@+id/label_client"-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="Client :"-->
-    <!--            android:textSize="20sp"-->
-    <!--            app:layout_constraintStart_toStartOf="parent"-->
-    <!--            Le baseLine. ici-->
-    <!--            app:layout_constraintBaseline_toBaselineOf="@id/saisie_client"/>-->
-
-    <!--        <EditText-->
-    <!--            android:id="@+id/saisie_poste"-->
-    <!--            android:layout_width="0dp"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:hint="12"-->
-    <!--            android:inputType="number"-->
-    <!--            android:textSize="20sp"-->
-    <!--            app:layout_constraintTop_toBottomOf="@id/saisie_client"-->
-    <!--            app:layout_constraintStart_toStartOf="@id/repere"-->
-    <!--            app:layout_constraintEnd_toEndOf="parent"-->
-    <!--            />-->
-
-    <!--        <TextView-->
-    <!--            android:id="@+id/label_poste"-->
-    <!--            android:layout_width="wrap_content"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:text="Poste n° :"-->
-    <!--            android:textSize="20sp"-->
-    <!--            app:layout_constraintStart_toStartOf="parent"-->
-    <!--             app:layout_constraintBaseline_toBottomOf="@id/saisie_poste"/>-->
-    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
-
-
-    <!--    &lt;!&ndash; Étape 2 — Guideline à 35 %, champs en 0dp, labels sur la ligne de base, chaîne de 3 boutons &ndash;&gt;-->
-    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
-    <!--        android:layout_height="match_parent"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        >-->
-
-    <!--        &lt;!&ndash; NOUVEAU Guideline : ligne INVISIBLE qui sert de repère aux autres vues &ndash;&gt;-->
-    <!--        &lt;!&ndash; layout_constraintGuide_percent="0.35" : placée à 35 % de la largeur &ndash;&gt;-->
+    <!-- NOUVEAU Guideline : ligne INVISIBLE qui sert de repère aux autres vues -->
+    <!-- layout_constraintGuide_percent="0.35" : placée à 35 % de la largeur -->
 
     <!--        <androidx.constraintlayout.widget.Guideline-->
     <!--            android:id="@+id/repere"-->
@@ -525,9 +522,9 @@
     <!--            android:orientation="vertical"-->
     <!--            app:layout_constraintGuide_percent="0.35" />-->
 
-    <!--        &lt;!&ndash; NOUVEAU layout_width="0dp" ne veut pas dire « largeur zéro » : &ndash;&gt;-->
-    <!--        &lt;!&ndash; c'est MATCH_CONSTRAINT, la vue s'étire entre ses contraintes Start et End &ndash;&gt;-->
-    <!--        &lt;!&ndash; (ici : de la Guideline jusqu'au bord droit du parent) &ndash;&gt;-->
+    <!-- NOUVEAU layout_width="0dp" ne veut pas dire « largeur zéro » : -->
+    <!-- c'est MATCH_CONSTRAINT, la vue s'étire entre ses contraintes Start et End -->
+    <!-- (ici : de la Guideline jusqu'au bord droit du parent) -->
     <!--        <EditText-->
     <!--            android:id="@+id/saisie_client"-->
     <!--            android:layout_width="0dp"-->
@@ -538,16 +535,16 @@
     <!--            app:layout_constraintStart_toStartOf="@id/repere"-->
     <!--            app:layout_constraintTop_toTopOf="parent" />-->
 
-    <!--        &lt;!&ndash; NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même &ndash;&gt;-->
-    <!--        &lt;!&ndash; ligne d'écriture que le texte du champ (alignement parfait) &ndash;&gt;-->
+    <!-- NOUVEAU constraintBaseline_toBaselineOf : le texte du label est sur la même -->
+    <!-- ligne d'écriture que le texte du champ (alignement parfait) -->
     <!--        <TextView-->
     <!--            android:id="@+id/label_client"-->
     <!--            android:layout_width="wrap_content"-->
     <!--            android:layout_height="wrap_content"-->
     <!--            android:text="Client :"-->
+    <!--            android:textSize="20sp"-->
     <!--            app:layout_constraintBaseline_toBaselineOf="@+id/saisie_client"-->
-    <!--            app:layout_constraintStart_toStartOf="parent"-->
-    <!--            android:textSize="20sp" />-->
+    <!--            app:layout_constraintStart_toStartOf="parent" />-->
 
     <!--        <EditText-->
     <!--            android:id="@+id/saisie_poste"-->
@@ -568,17 +565,19 @@
     <!--            android:textSize="20sp"-->
     <!--            app:layout_constraintBaseline_toBaselineOf="@+id/saisie_poste"-->
     <!--            app:layout_constraintStart_toStartOf="parent"-->
-    <!--            />-->
+    <!--            tools:layout_editor_absoluteX="30dp"-->
+    <!--            tools:layout_editor_absoluteY="7dp" />-->
+
     <!--        <Button-->
     <!--            android:id="@+id/bouton_internet"-->
     <!--            android:layout_width="0dp"-->
     <!--            android:layout_height="wrap_content"-->
     <!--            android:layout_marginTop="24dp"-->
     <!--            android:text="Internet"-->
-    <!--            app:layout_constraintTop_toBottomOf="@id/saisie_poste"-->
-    <!--            app:layout_constraintHorizontal_weight="1"-->
     <!--            app:layout_constraintEnd_toStartOf="@id/bouton_jeux"-->
-    <!--            app:layout_constraintStart_toStartOf="parent"/>-->
+    <!--            app:layout_constraintHorizontal_weight="1"-->
+    <!--            app:layout_constraintStart_toStartOf="parent"-->
+    <!--            app:layout_constraintTop_toBottomOf="@id/saisie_poste" />-->
     <!--        &lt;!&ndash; constraintTop_toTopOf="@id/bouton_internet" : même hauteur que le 1er bouton &ndash;&gt;-->
     <!--        <Button-->
     <!--            android:id="@+id/bouton_jeux"-->
@@ -586,162 +585,209 @@
     <!--            android:layout_height="wrap_content"-->
     <!--            android:layout_marginStart="8dp"-->
     <!--            android:text="Jeux"-->
-    <!--            app:layout_constraintTop_toTopOf="@id/bouton_internet"-->
-    <!--            app:layout_constraintStart_toEndOf="@id/bouton_internet"-->
     <!--            app:layout_constraintEnd_toStartOf="@id/bouton_scan"-->
     <!--            app:layout_constraintHorizontal_weight="1"-->
-    <!--            />-->
+    <!--            app:layout_constraintStart_toEndOf="@id/bouton_internet"-->
+    <!--            app:layout_constraintTop_toTopOf="@id/bouton_internet" />-->
+
     <!--        <Button-->
     <!--            android:id="@+id/bouton_scan"-->
     <!--            android:layout_width="0dp"-->
     <!--            android:layout_height="wrap_content"-->
     <!--            android:layout_marginStart="8dp"-->
     <!--            android:text="Scan"-->
-    <!--            app:layout_constraintHorizontal_weight="1"-->
-    <!--            app:layout_constraintTop_toTopOf="@id/bouton_internet"-->
-    <!--            app:layout_constraintStart_toEndOf="@id/bouton_jeux"-->
     <!--            app:layout_constraintEnd_toEndOf="parent"-->
-    <!--            />-->
-
-
+    <!--            app:layout_constraintHorizontal_weight="1"-->
+    <!--            app:layout_constraintStart_toEndOf="@id/bouton_jeux"-->
+    <!--            app:layout_constraintTop_toTopOf="@id/bouton_internet" />-->
 
     <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
 
+
+
     <!-- Étape 1 — un bouton : clic court = réserver, appui long = annuler -->
-    <!--    <Button-->
-    <!--        android:id="@+id/btnPoste"-->
+    <!--        <Button-->
+    <!--            android:id="@+id/btnPoste"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:text="Poste 5 (clic : réserver · appui long : annuler)" />-->
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/txtMessage"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="12dp"-->
+    <!--            android:text="Poste 5 : libre"-->
+    <!--            android:textSize="24sp"-->
+    <!--            android:textStyle="bold" />-->
+    <!--        <EditText-->
+    <!--            android:id="@+id/saisieClient"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:hint="Nom du client"-->
+    <!--            android:inputType="textPersonName"-->
+    <!--            android:textSize="20sp" />-->
+    <!--        <Button-->
+    <!--            android:id="@+id/btnDetail"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="12dp"-->
+    <!--            android:text="Réserver le poste 5 →" />-->
+
+
+    <!--    <androidx.recyclerview.widget.RecyclerView-->
+    <!--        android:id="@+id/liste"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="match_parent" />-->
+    <!-- Étape 1 — un bandeau en dégradé et un bouton qui change de couleur à l'appui -->
+    <!-- NOUVEAU Button + background="@drawable/s13_bouton_fond" : fond qui change -->
+    <!-- selon l'état (selector) ; app:backgroundTint="@null" est OBLIGATOIRE : -->
+    <!-- sans lui, le thème Material repeint le bouton et cache ce fond -->
+    <!--    <TextView-->
     <!--        android:layout_width="match_parent"-->
     <!--        android:layout_height="wrap_content"-->
-    <!--        android:text="Poste 5 (clic : réserver · appui long : annuler)" />-->
+
+    <!--        android:padding="16dp"-->
+    <!--        android:text="Cybercafé Al Amal"-->
+    <!--        android:textColor="@color/s13_white"-->
+    <!--        android:textSize="24sp"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:background="@drawable/s13_bandeau"/>-->
+
+    <!--    <Button-->
+    <!--        android:id="@+id/btnReserver"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="64dp"-->
+    <!--        android:layout_marginTop="24dp"-->
+    <!--        android:text="Réserver un poste"-->
+    <!--        android:textColor="@color/s13_white"-->
+    <!--        android:textSize="20sp"-->
+    <!--        android:background="@drawable/s13_bouton_fond"-->
+    <!--        app:backgroundTint="@null"-->
+    <!--        />-->
 
     <!--    <TextView-->
-    <!--        android:id="@+id/txtMessage"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:layout_marginTop="12dp"-->
-    <!--        android:text="Poste 5 : libre"-->
-    <!--        android:textSize="24sp"-->
-    <!--        android:textStyle="bold" />-->
-    <!--    <EditText-->
-    <!--        android:id="@+id/saisieClient"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:hint="Nom du client"-->
-    <!--        android:inputType="textPersonName"-->
-    <!--        android:textSize="20sp" />-->
-    <!--    <Button-->
-    <!--        android:id="@+id/btnDetail"-->
-    <!--        android:layout_width="match_parent"-->
-    <!--        android:layout_height="wrap_content"-->
-    <!--        android:layout_marginTop="12dp"-->
-    <!--        android:text="Réserver le poste 5 →" />-->
-<!--    <androidx.recyclerview.widget.RecyclerView-->
-<!--        android:id="@+id/liste"-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="match_parent"/>-->
-<!--    <TextView-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:padding="16dp"-->
-<!--        android:background="@drawable/s13_bandeaux"-->
-<!--        android:text="Cybercafé Al Amal"-->
-<!--        android:textColor="@color/s13_white"-->
-<!--        android:textSize="24sp"-->
-<!--        android:textStyle="bold" />-->
+    <!--        style="@style/s13_TitreTarifs"-->
+    <!--        android:text="Nos tarifs" />-->
 
-<!--    <Button-->
-<!--        android:id="@+id/btnReserver"-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="64dp"-->
-<!--        android:layout_marginTop="24dp"-->
-<!--        android:text="Réserver un poste"-->
-<!--        android:textColor="@color/s13_white"-->
-<!--        android:background="@drawable/s13_bouton_fond"-->
-<!--        android:textSize="20sp"-->
-<!--        app:backgroundTint="@null" />-->
+    <!--    <TextView-->
+    <!--        style="@style/s13_TarifTexte"-->
+    <!--        android:text="Internet · 5 DH / heure" />-->
 
-<!--    <TextView-->
-<!--        style ="@style/s13_TitreTarifs"-->
-<!--        android:text="Nos tarifs" />-->
+    <!--    <TextView-->
+    <!--        style="@style/s13_TarifTexte"-->
+    <!--        android:text="Impression · 1 DH / page" />-->
 
-<!--    <TextView-->
-<!--        style= "@style/s13_TarifTexte"-->
-<!--        android:text="Internet · 5 DH / heure" />-->
-
-<!--    <TextView-->
-<!--        style= "@style/s13_TarifTexte"-->
-<!--        android:text="Impression · 1 DH / page" />-->
-
-<!--    <TextView-->
-<!--        style= "@style/s13_TarifTexte"-->
-<!--        android:text="Scanner · 2 DH / page" />-->
+    <!--    <TextView-->
+    <!--        style="@style/s13_TarifTexte"-->
+    <!--        android:text="Scanner · 2 DH / page" />-->
 
 
-<!--    <Button-->
-<!--        android:id="@+id/btnCharger"-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:layout_margin="16dp"-->
-<!--        android:text="Charger les postes" />-->
+    <!--        <Button-->
+    <!--            android:id="@+id/btnCharger"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_margin="16dp"-->
+    <!--            android:text="Charger les postes" />-->
 
-<!--    <com.google.android.material.progressindicator.LinearProgressIndicator-->
-<!--        android:id="@+id/chargement"-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:indeterminate="true"-->
-<!--        android:visibility="gone" />-->
+    <!--        <com.google.android.material.progressindicator.LinearProgressIndicator-->
+    <!--            android:id="@+id/chargement"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:indeterminate="true"-->
+    <!--            android:visibility="gone" />-->
 
-<!--    <com.google.android.material.card.MaterialCardView-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:layout_marginTop="16dp">-->
+    <!--        <com.google.android.material.card.MaterialCardView-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="16dp">-->
 
-<!--        <TextView-->
-<!--            android:id="@+id/txtPostes"-->
-<!--            android:layout_width="match_parent"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:padding="16dp"-->
-<!--            android:text="Aucun poste chargé"-->
-<!--            android:textSize="20sp" />-->
-<!--    </com.google.android.material.card.MaterialCardView>-->
+    <!--            <TextView-->
+    <!--                android:id="@+id/txtPostes"-->
+    <!--                android:layout_width="match_parent"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:padding="16dp"-->
+    <!--                android:text="Aucun poste chargé"-->
+    <!--                android:textSize="20sp" />-->
+    <!--        </com.google.android.material.card.MaterialCardView>-->
 
-<!--    <LinearLayout-->
-<!--        android:layout_width="match_parent"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:layout_marginTop="16dp"-->
-<!--        android:gravity="center_vertical"-->
-<!--        android:orientation="horizontal">-->
+    <!--        <LinearLayout-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginTop="16dp"-->
+    <!--            android:gravity="center_vertical"-->
+    <!--            android:orientation="horizontal">-->
 
-<!--        <Button-->
-<!--            android:id="@+id/btnCompteur"-->
-<!--            android:layout_width="wrap_content"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:text="+1" />-->
+    <!--            <Button-->
+    <!--                android:id="@+id/btnCompteur"-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:text="+1" />-->
 
-<!--        <TextView-->
-<!--            android:id="@+id/txtCompteur"-->
-<!--            android:layout_width="wrap_content"-->
-<!--            android:layout_height="wrap_content"-->
-<!--            android:layout_marginStart="16dp"-->
-<!--            android:text="Clics : 0"-->
-<!--            android:textSize="20sp" />-->
-<!--    </LinearLayout>-->
+    <!--            <TextView-->
+    <!--                android:id="@+id/txtCompteur"-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:layout_marginStart="16dp"-->
+    <!--                android:text="Clics : 0"-->
+    <!--                android:textSize="20sp" />-->
+    <!--        </LinearLayout>-->
 
     <!-- Étape 4 — un bouton qui lance un CALCUL long, et un texte pour le résultat -->
-    <Button
-        android:id="@+id/btnCalculer"
+    <!--    <Button-->
+    <!--        android:id="@+id/btnCalculer"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginTop="16dp"-->
+    <!--        android:text="Compter les nombres premiers" />-->
+
+    <!--    <TextView-->
+    <!--        android:id="@+id/txtCalcul"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginTop="8dp"-->
+    <!--        android:text="Aucun calcul"-->
+    <!--        android:textSize="18sp" />-->
+
+    <!--    <LinearLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:orientation="horizontal">-->
+
+    <!--        <Button-->
+    <!--            android:id="@+id/btnAccueil"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_weight="1"-->
+    <!--            android:text="Accueil" />-->
+
+    <!--        <Button-->
+    <!--            android:id="@+id/btnHistorique"-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_weight="1"-->
+    <!--            android:layout_marginStart="8dp"-->
+    <!--            android:text="Historique" />-->
+    <!--    </LinearLayout>-->
+
+    <!--    <FrameLayout-->
+    <!--        android:id="@+id/conteneur"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="0dp"-->
+    <!--        android:layout_weight="1"-->
+    <!--        android:layout_marginTop="16dp" />-->
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Compter les nombres premiers" />
-
-    <TextView
-        android:id="@+id/txtCalcul"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:text="Aucun calcul"
-        android:textSize="18sp" />
-
-
+        android:orientation="horizontal">
+        <com.google.android.material.tabs.TabLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/onglets"/>
+        <androidx.viewpager2.widget.ViewPager2
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:id="@+id/pages"
+            android:layout_weight="1"/>
+    </LinearLayout>
 </LinearLayout>
