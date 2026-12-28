@@ -53,7 +53,8 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.core.splashscreen)           // écran de démarrage
     implementation(libs.androidx.dynamicanimation)            // animation physique (S22)
-    implementation(libs.androidx.fragment.ktx)                // Fragments (S08)
+    implementation(libs.androidx.fragment.ktx)
+    implementation(libs.androidx.material3)                // Fragments (S08)
     implementation(libs.androidx.navigation.fragment.ktx)     // Navigation Drawer (S19)
     implementation(libs.androidx.navigation.ui.ktx)
     implementation(libs.androidx.recyclerview)                // RecyclerView (S11)

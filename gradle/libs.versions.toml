@@ -20,6 +20,7 @@ kotlin = "2.2.10"
 activityCompose = "1.13.0"
 composeBom = "2026.09.00"
 cardview = "1.0.0"
+material3 = "1.5.0"
 
 [libraries]
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
@@ -49,6 +50,7 @@ circleimageview = { group = "de.hdodenhof", name = "circleimageview", version.re
 glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
