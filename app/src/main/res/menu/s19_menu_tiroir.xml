@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- single : un seul item coché à la fois -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_ajouter"
+            android:icon="@drawable/s19_ic_ajout_etudiant"
+            android:title="@string/s19_menu_ajouter" />
+        <item
+            android:id="@+id/nav_liste"
+            android:icon="@drawable/s19_ic_liste"
+            android:title="@string/s19_menu_liste" />
+    </group>
+</menu>

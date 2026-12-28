@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Variante SANS barre d'action (écrans avec Toolbar : étapes 3, 4 et 6) -->
+    <!-- Le Playground garde le thème de l'application (Theme.AlAmal) : on lui retire seulement sa barre -->
+    <style name="s19_Theme.AlAmalS19.NoActionBar" parent="Theme.AlAmal">
+        <!-- NOUVEAU windowActionBar false + windowNoTitle true : l'écran n'a plus -->
+        <!-- de barre d'action à lui ; la MaterialToolbar du layout prend sa place -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
